@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <h2>Чат</h2>
+    <div class="login">
+      <input id="name" placeholder="Имя" />
+      <input id="room" placeholder="Комната" />
+      <select id="status">
+        <option>Online</option>
+        <option>Busy</option>
+        <option>Away</option>
+      </select>
+      <button id="connect">Войти</button>
+    </div>
+    <h3>Участники</h3>
+    <div id="participants" class="participants"></div>
+  </aside>
+
+  <main class="chat">
+    <div id="messages" class="messages"></div>
+    <div class="message-input">
+      <input id="msg" placeholder="Напишите сообщение..." />
+      <button id="send">➤</button>
+    </div>
+  </main>
+</div>
+
+<script src="client.js"></script>
+</body>
+</html>
